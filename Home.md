@@ -5,8 +5,8 @@
 <h2 align="center"><i>SQL to .csv export</i></h2>
 
 ### Table of contents:
-1. [ExportData](https://github.com/emmateva18/converter-sql-to-csv/wiki/1.-About)
-2. [ImportData](https://github.com/emmateva18/converter-sql-to-csv/wiki/2.-Technical-Overview)
-3. [Entities](https://github.com/emmateva18/converter-sql-to-csv/wiki/3.-Conclusion)
-4. [MSSQL database](https://github.com/emmateva18/converter-sql-to-csv/wiki/QA-Documentation)
+1. [ExportData](https://github.com/emmateva18/converter-sql-to-csv/wiki/1.-ExportData)
+2. [ImportData](https://github.com/emmateva18/converter-sql-to-csv/wiki/2.-ImportData)
+3. [Entities](https://github.com/emmateva18/converter-sql-to-csv/wiki/3.-Entities)
+4. [MSSQL database](https://github.com/emmateva18/converter-sql-to-csv/wiki/4.-MSSQL-database)
 5. [How to use?](https://github.com/emmateva18/converter-sql-to-csv/wiki/How-to-download%3F)
