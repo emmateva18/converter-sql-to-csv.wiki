@@ -9,4 +9,4 @@
 2. [ImportData](https://github.com/emmateva18/converter-sql-to-csv/wiki/2.-ImportData)
 3. [Entities](https://github.com/emmateva18/converter-sql-to-csv/wiki/3.-Entities)
 4. [MSSQL database](https://github.com/emmateva18/converter-sql-to-csv/wiki/4.-MSSQL-database)
-5. [How to use?](https://github.com/emmateva18/converter-sql-to-csv/wiki/How-to-use?%3F)
+5. [How to use?](https://github.com/emmateva18/converter-sql-to-csv/wiki/5.-How-to-use%3F)
